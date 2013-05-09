@@ -6,4 +6,4 @@
 - Original Nitrogen Site: **[nitrogenproject.com](nitrogenproject.com)**
 
 ## Wiki Pages
-- [N2O home](wiki/N2O)
+- [N2O home](N2O)
