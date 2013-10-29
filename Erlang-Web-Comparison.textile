@@ -2,77 +2,81 @@ h1. Comparison of Erlang Web Frameworks
 
 h2. Features
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\7.ARCHITECTURE|
-|Event-driven           |-|y|-|-|y|y|
-|Data model             |-|y|y|y|-|y|
-|View/Controller (web)  |y|y|y|y|y|y|
-|View/Controller (email)|-|y|-|-|-|y|
+|Event-driven           |-|y|-|-|y|y|y|
+|Data model             |-|y|y|y|y|-|y|
+|View/Controller (web)  |y|y|y|y|y|y|y|
+|View/Controller (email)|-|y|-|-|-|-|y|
 |\7.DEVELOPMENT|
-|Admin interface        |-|y|-|-|-|y|
-|Automatic recompile    |-|y|-|y|y|y|
+|Admin interface        |-|y|-|-|y|-|y|
+|Automatic recompile    |-|y|-|y|y|y|y|
 |Framework for
-functional tests        |-|y|-|-|-|-|
+functional tests        |-|y|-|-|-|-|-|
 |\7.PRODUCTION|
-|Error logging          |-|y|y|y|y|y|
-|Hot code upgrades      |-|y|-|-|y|y|
+|Error logging          |-|y|y|y|y|y|y|
+|Hot code upgrades      |-|y|-|-|y|y|y|
 
 h2. More Features
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\7.DATA MODEL|
-|Code generation    |n/a|y|-|y|n/a|-|
-|Data validation    |n/a|y|y|y|n/a|y|
-|EDoc generation    |n/a|y|-|-|n/a|y|
+|Code generation    |n/a|y|-|y|no|n/a|-|
+|Data validation    |n/a|y|y|y|y|n/a|y|
+|EDoc generation    |n/a|y|-|-|-|n/a|y|
 |\7.I18N/L10N|
 |Template localization|-|y|y|-|-|y|
-|UTF-8 in Erlang code |-|y|-|-|-|y|
-|Multilingual data|-|-|-|-|-|y|
-|Support for RTL languages|-|-|-|-|-|y|
+|UTF-8 in Erlang code |-|y|-|-|-|-|y|
+|Multilingual data|-|-|-|-|-|-|y|
+|Support for RTL languages|-|-|-|-|-|-|y|
 |Translations|en|en|en|en|en|en, de, es, et, fr, nl, pl, ru, tr, zh|
-|Automatic language selection|-|y|-|-|-|y|
+|Automatic language selection|-|y|-|-|-|-|y|
 |\7.JAVASCRIPT|
-|JSON generation      |-|y|-|-|y|y|
-|Built-in Comet       |-|y|-|-|y|y|
-|Built-in Websocket   |-|y|-|-|-|y|
-|JS form validation   |-|-|-|-|y|y|
-|Server form validation|-|-|-|-|y|y|
+|JavaScript generation      |-|-|-|-|y|-|-|
+|JSON generation      |-|y|-|-|y|y|y|
+|Built-in Comet       |-|y|-|-|y|y|y|
+|Built-in Websocket   |-|y|-|-|y|-|y|
+|JS form validation   |-|-|-|-|-|y|y|
+|Server form validation|-|-|-|-|-|y|y|
 |\7.MOBILE|
-|User agent categorization|-|-|-|-|-|y|
-|User agent specific templates|-|-|-|-|-|y|
+|User agent categorization|-|-|-|-|-|-|y|
+|User agent specific templates|-|-|-|-|-|-|y|
 |\7.OTHER|
-|Module system|-|-|-|-|-|y|
-|Virtual Hosts|-|-|-|-|-|y|
-|Pluggable Access Control|-|?|-|-|-|y|
-|Automatic media resize|-|-|-|-|-|y|
-|PDF/EPS previews|-|-|-|-|-|y|
+|Module system|-|-|-|-|-|-|y|
+|Virtual Hosts|-|-|-|-|-|-|y|
+|Pluggable Access Control|-|?|-|-|y|-|y|
+|Automatic media resize|-|-|-|-|y|-|y|
+|PDF/EPS previews|-|-|-|-|-|-|y|
+|Elixir/Joxa samples|-|-|-|-|-|y|-|-|
+|Session Security AES/RIPEMD|-|-|-|-|-|y|-|-|
 
 h2. Technologies
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/_."N2O":http://synrc.com/framework/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\7.DATABASES|
-|"CouchDB":http://couchdb.apache.org/                |n/a|-|y|-|n/a|-|
-|"Mnesia":http://en.wikipedia.org/wiki/Mnesia        |n/a|y|y|y|n/a|-|
-|"MongoDB":http://www.mongodb.org/                   |n/a|y|-|-|n/a|-|
-|"MySQL":http://en.wikipedia.org/wiki/MySQL          |n/a|y|-|y|n/a|-|
-|"PostgreSQL":http://en.wikipedia.org/wiki/PostgreSQL|n/a|y|-|y|n/a|y|
-|"Riak":http://wiki.basho.com/                       |n/a|y|-|-|n/a|-|
-|"Tokyo Tyrant":http://1978th.net/tokyotyrant/       |n/a|y|-|-|n/a|-|
+|"CouchDB":http://couchdb.apache.org/                |n/a|-|y|-|-|n/a|-|
+|"Mnesia":http://en.wikipedia.org/wiki/Mnesia        |n/a|y|y|y|y|n/a|-|
+|"MongoDB":http://www.mongodb.org/                   |n/a|y|-|-|-|n/a|-|
+|"MySQL":http://en.wikipedia.org/wiki/MySQL          |n/a|y|-|y|-|n/a|-|
+|"PostgreSQL":http://en.wikipedia.org/wiki/PostgreSQL|n/a|y|-|y|-|n/a|y|
+|"Riak":http://wiki.basho.com/                       |n/a|y|-|-|y|n/a|-|
+|"KAI":http://kai.sf.net/                            |n/a|-|-|-|y|-|-|
+|"Tokyo Tyrant":http://1978th.net/tokyotyrant/       |n/a|y|-|-|-|n/a|-|
 |\7.TEMPLATES|
-|"ErlyDTL":http://code.google.com/p/erlydtl/         |y|y|y|-|-|y|
-|"ErlTL":http://erlyweb.org/doc/erltl.html           |-|-|-|y|-|-|
-|"WPart":http://wiki.erlang-web.org/WPartTemplates   |-|-|y|-|-|-|
-|"Nitrogen records":http://nitrogenproject.com/doc/elements.html|-|-|-|-|y|-|
+|"ErlyDTL":http://code.google.com/p/erlydtl/         |y|y|y|-|y|-|y|
+|"ErlTL":http://erlyweb.org/doc/erltl.html           |-|-|-|y|-|-|-|
+|"WPart":http://wiki.erlang-web.org/WPartTemplates   |-|-|y|-|-|-|-|
+|"Nitrogen records":http://nitrogenproject.com/doc/elements.html|-|-|-|-|y|y|-|
 |\7.CONTAINER|
 |"EWGI":http://github.com/skarab/ewgi                         |-|-|y|-|-|-|
 |"SimpleBridge":http://github.com/nitrogen/simple_bridge      |-|y|-|-|y|-|
 |"Webmachine":http://bitbucket.org/justin/webmachine/wiki/Home|-|-|-|-|y|y|
 |\7.SERVERS|
-|"Cowboy":https://github.com/extend/cowboy                    |-|y|-|-|y|-|
-|"Inets":http://www.erlang.org/doc/apps/inets/users_guide.html|-|-|y|-|y|-|
-|"Misultin \(deprecated\)":https://github.com/ostinelli/misultin|-|y|-|-|-|-|
-|"Mochiweb":https://github.com/mochi/mochiweb                 |y|y|-|-|y|y|
-|"Yaws":http://yaws.hyber.org/                                |-|-|y|y|y|-|
+|"Cowboy":https://github.com/extend/cowboy                    |-|y|-|-|y|y|-|
+|"Inets":http://www.erlang.org/doc/apps/inets/users_guide.html|-|-|y|-|-|y|-|
+|"Misultin \(deprecated\)":https://github.com/ostinelli/misultin|-|y|-|-|-|-|-|
+|"Mochiweb":https://github.com/mochi/mochiweb                 |y|y|-|-|-|y|y|
+|"Yaws":http://yaws.hyber.org/                                |-|-|y|y|-|y|-|
 
 h2. Maturity
 
